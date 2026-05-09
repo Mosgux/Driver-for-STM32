@@ -1,0 +1,32 @@
+*** Creating Trace Output File '.\Obj\AD603_TEST.tra' Ok.
+### Preparing for ADS-LD.
+### Creating ADS-LD Command Line
+### List of Objects: adding '".\obj\main.o"'
+### List of Objects: adding '".\obj\charlcd.o"'
+### List of Objects: adding '".\obj\dac.o"'
+### List of Objects: adding '".\obj\delay.o"'
+### List of Objects: adding '".\obj\key.o"'
+### List of Objects: adding '".\obj\peripheralinit.o"'
+### List of Objects: adding '".\obj\misc.o"'
+### List of Objects: adding '".\obj\stm32f10x_dac.o"'
+### List of Objects: adding '".\obj\stm32f10x_gpio.o"'
+### List of Objects: adding '".\obj\stm32f10x_rcc.o"'
+### List of Objects: adding '".\obj\core_cm3.o"'
+### List of Objects: adding '".\obj\system_stm32f10x.o"'
+### List of Objects: adding '".\obj\startup_stm32f10x_hd.o"'
+### ADS-LD Command completed:
+--cpu Cortex-M3 ".\obj\main.o" ".\obj\charlcd.o" ".\obj\dac.o" ".\obj\delay.o" ".\obj\key.o" ".\obj\peripheralinit.o" ".\obj\misc.o" ".\obj\stm32f10x_dac.o" ".\obj\stm32f10x_gpio.o" ".\obj\stm32f10x_rcc.o" ".\obj\core_cm3.o" ".\obj\system_stm32f10x.o" ".\obj\startup_stm32f10x_hd.o" 
+--strict --scatter ".\Obj\AD603_TEST.sct" 
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\List\AD603_TEST.map" -o .\Obj\AD603_TEST.axf### Preparing Environment (PrepEnvAds)
+### ADS-LD Output File: '.\Obj\AD603_TEST.axf'
+### ADS-LD Command File: '.\Obj\AD603_TEST.lnp'
+### Checking for dirty Components...
+### Creating CmdFile '.\Obj\AD603_TEST.lnp', Handle=0x0000033C
+### Writing '.lnp' file
+### ADS-LD Command file '.\Obj\AD603_TEST.lnp' is ready.
+### ADS-LD: About to start ADS-LD Thread.
+### ADS-LD: executed with 0 errors
+### Updating obj list
+### LDADS_file() completed.

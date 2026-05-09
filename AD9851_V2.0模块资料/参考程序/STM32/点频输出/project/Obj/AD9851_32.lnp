@@ -1,0 +1,5 @@
+--cpu Cortex-M3 ".\obj\startup_stm32f10x_hd.o" ".\obj\main.o" ".\obj\peripheralinit.o" ".\obj\delay.o" ".\obj\core_cm3.o" ".\obj\system_stm32f10x.o" ".\obj\misc.o" ".\obj\stm32f10x_fsmc.o" ".\obj\stm32f10x_gpio.o" ".\obj\stm32f10x_rcc.o" 
+--strict --scatter ".\Obj\AD9851_32.sct" 
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\List\AD9851_32.map" -o .\Obj\AD9851_32.axf

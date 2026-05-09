@@ -1,0 +1,5 @@
+-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I..\User -I..\CMSIS -I..\CMSIS\CoreSupport -I..\CMSIS\DeviceSupport\STM32F10x -I..\STM32F10x_StdPeriph_Driver\inc 
+-I D:\keil\ARM\RV31\INC 
+-I D:\keil\ARM\CMSIS\Include 
+-I D:\keil\ARM\Inc\ST\STM32F10x 
+-DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD -o ".\Obj\peripheralinit.o" --omf_browse ".\Obj\peripheralinit.crf" --depend ".\Obj\peripheralinit.d" "..\User\PeripheralInit.c"
